@@ -6,3 +6,14 @@
   */
  #include "Python.h"
  #include "pyobjc-api.h"
+--- a/Modules/objc/test/function.m     2026-12-01 17:14:19
++++ b/Modules/objc/test/function.m     2026-12-01 17:14:19
+@@ -93,7 +93,7 @@
+         return NULL;
+     }
+ 
+-    r = doubleInt(-PyLong_AsLong(args[0]));
++    r = doubleInt((int)-PyLong_AsLong(args[0]));
+     return PyLong_FromLong(r);
+ }
+ 
