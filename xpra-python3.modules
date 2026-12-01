@@ -166,9 +166,9 @@
 
 	<distutils id="python3-setuptools_rust" python3="1">
 		<branch
-			module="s/setuptools_rust/setuptools_rust-1.13.0.tar.gz"
-			hash="sha256:f2afcf4baeee689910ce49cfa8aad4e08cce72f417449bcc32891b8664fdc726"
-			version="1.13.0">
+			module="s/setuptools_rust/setuptools_rust-1.14.0.tar.gz"
+			hash="sha256:506bcfa4431dfdc864b669e254c5573e309adce30802b2c41a736804d0450135"
+			version="1.14.0">
 			<patch file="setuptools-rust-setup-py.patch" strip="1"/>
 		</branch>
 		<dependencies>
