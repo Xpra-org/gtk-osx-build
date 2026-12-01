@@ -427,9 +427,9 @@
 
        <pip id="python3-packaging" python3="1">
                <branch
-                       module="p/packaging/packaging-26.3.tar.gz"
-                       hash="sha256:94edc256424af38762eb31306eed28beb9f0efc50a8837492c9d6fd6004aed79"
-                       version="26.3">
+                       module="p/packaging/packaging-26.4.tar.gz"
+                       hash="sha256:c4b671c41ddb9bf26e543c37723610d28fb6bf7affc4da17cf048d419d2c062a"
+                       version="26.4">
                </branch>
 		<dependencies>
 			<dep package="python3"/>
