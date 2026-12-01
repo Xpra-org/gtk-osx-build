@@ -22,9 +22,9 @@
 
 	<distutils id="python3-coverage" python3="1">
 		<branch
-			module="c/coverage/coverage-7.17.4.tar.gz"
-			hash="sha256:25ed180a4fb75b487509a4568acead1de41aefab8bedb06ac1ed5c14223fef97"
-			version="7.17.4"/>
+			module="c/coverage/coverage-7.18.0.tar.gz"
+			hash="sha256:dd7258fab7dbc3bedcc94d6e9d4431408e390f080687b3463dbee3147715867f"
+			version="7.18.0"/>
 		<dependencies>
 			<dep package="python3"/>
 		</dependencies>
