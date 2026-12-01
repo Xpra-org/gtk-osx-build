@@ -202,7 +202,9 @@
          mesonargs="-Dopenssl=enabled">
     <branch module="glib-networking/2.90/glib-networking-2.90.1.tar.xz"
             version="2.90.1"
-            hash="sha256:ea95636590098355a05e3027579dba1a9a950b05e456b2488ea03d82e4b6c18a" />
+            hash="sha256:ea95636590098355a05e3027579dba1a9a950b05e456b2488ea03d82e4b6c18a">
+      <patch file="glib-networking-declaration-after-statement.patch" strip="1" />
+    </branch>
     <dependencies>
       <dep package="libproxy" />
       <dep package="gnutls" />
