@@ -439,6 +439,19 @@
 		</after>
 	</pip>
 
+	<pip id="python3-parsing" python3="1">
+		<branch
+			module="p/pyparsing/pyparsing-3.3.3.tar.gz"
+			hash="sha256:928ae7e20211f3b6f3915a72f06a0cfd29ab9d24279dd6346b6b1a7146397d36"
+			version="3.3.3"/>
+		<dependencies>
+			<dep package="python3"/>
+		</dependencies>
+		<after>
+			<dep package="python3"/>
+		</after>
+	</pip>
+
 	<distutils id="python3-aioquic" python3="1">
 		<branch
 			module="a/aioquic/aioquic-1.9.2.tar.gz"
