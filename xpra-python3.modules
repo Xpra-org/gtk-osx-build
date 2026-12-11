@@ -58,9 +58,9 @@
 
 	<distutils id="python3-zeroconf" python3="1">
 		<branch
-			module="z/zeroconf/zeroconf-0.154.0.tar.gz"
-			hash="sha256:830315497af9bbd75924c2218cd3b64f0bde0e808ee316aabb5d9288836c0c43"
-			version="0.154.0"/>
+			module="z/zeroconf/zeroconf-0.154.1.tar.gz"
+			hash="sha256:2fca3578ef75cbb4d623b35679849b7dfbb2ed956910153039354d297e1910b9"
+			version="0.154.1"/>
 		<dependencies>
 			<dep package="python3-ifaddr"/>
 			<dep package="python3-async-timeout"/>
