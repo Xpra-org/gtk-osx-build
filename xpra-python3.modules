@@ -593,9 +593,9 @@
 
        <pip id="python3-fido2" python3="1">
                 <branch
-                        module="f/fido2/fido2-2.2.1.tar.gz"
-                        hash="sha256:85787428a94c3f8eaf72f0ff30afba983b559a1b1b795c93318c81b4ad4062c4"
-                        version="2.2.1">
+                        module="f/fido2/fido2-2.3.0.tar.gz"
+                        hash="sha256:59e49df81d8f471966648e694be02f21a7ca2e4eb2fac3a03da6db8c54aa56d8"
+                        version="2.3.0">
                 </branch>
                 <dependencies>
                         <dep package="python3-future"/>
