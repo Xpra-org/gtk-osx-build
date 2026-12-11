@@ -353,9 +353,9 @@
 
 	<distutils id="python3-uvloop" python3="1">
 		<branch
-			module="u/uvloop/uvloop-0.23.0.tar.gz"
-			hash="sha256:28d160f51ab4da3b187063652e643dea6831072add4adc1e6d62afbe73b6be27"
-			version="0.23.0">
+			module="u/uvloop/uvloop-0.24.0.tar.gz"
+			hash="sha256:5249873ab53a31c2593c5edcfe0cbb334c733b3f15740e0b8576bb3b66c7ce3b"
+			version="0.24.0">
 		</branch>
 		<dependencies>
 			<dep package="python3"/>
