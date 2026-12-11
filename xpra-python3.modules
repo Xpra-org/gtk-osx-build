@@ -367,9 +367,9 @@
 
 	<distutils id="python3-pyopenssl" python3="1">
 		<branch
-			module="p/pyopenssl/pyopenssl-26.4.0.tar.gz"
-			hash="sha256:28dfcce0162b9211413e26dfbfdf1d24317fbeba18fc93c12400a1856b2a0bc7"
-			version="26.4.0">
+			module="p/pyopenssl/pyopenssl-26.5.1.tar.gz"
+			hash="sha256:390635a570ced549027a8cad18315b2a08c6c6fa06a71d6ad0cd3bb40bb1fcaa"
+			version="26.5.1">
 		</branch>
 		<dependencies>
 			<dep package="python3"/>
