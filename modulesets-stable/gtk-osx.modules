@@ -222,9 +222,9 @@
   </meson>
   <meson id="pango"
          mesonargs="-Dfontconfig=enabled -Dintrospection=enabled">
-    <branch module="pango/1.58/pango-1.58.2.tar.xz"
-            version="1.58.2"
-            hash="sha256:342385b6ca3b7c73455d7c80a13b7dbe4489e00bc3bd4c5bd6ed4dce421e374a" />
+    <branch module="pango/1.58/pango-1.58.3.tar.xz"
+            version="1.58.3"
+            hash="sha256:bab2411e28bfa926997be9846761ca67f6eb333f57d3bd6ef27fc576f9a38aac" />
     <dependencies>
       <dep package="glib" />
       <dep package="cairo" />
