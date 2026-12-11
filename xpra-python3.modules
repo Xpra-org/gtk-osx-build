@@ -454,9 +454,9 @@
 
 	<distutils id="python3-aioquic" python3="1">
 		<branch
-			module="a/aioquic/aioquic-1.9.2.tar.gz"
-			hash="sha256:badbe512bc69f45e52414159a050140eab0f7ba3f91aab228e55dfa42f409504"
-			version="1.9.2">
+			module="a/aioquic/aioquic-1.9.3.tar.gz"
+			hash="sha256:fbf52bbff84d7b0fe697fb4526f686a0783aaffe27e0ecf07ebe397f72f44d36"
+			version="1.9.3">
 		</branch>
 		<dependencies>
 			<dep package="python3"/>
