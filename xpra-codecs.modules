@@ -232,10 +232,10 @@
 	</autotools>
 
 	<cmake id="libyuv" cmakeargs="-DCMAKE_MACOSX_RPATH=ON -DCMAKE_INSTALL_NAME_DIR=@rpath -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DLIBYUV_DISABLE_JPEG=ON">
-		<!-- Debian source snapshot from 2026-10-08. -->
-		<branch module="https://deb.debian.org/debian/pool/main/liby/libyuv/libyuv_0.0.1984.20261118.orig.tar.xz"
-			version="0.0.1984.20261118" checkoutdir="libyuv-0.0.1984.20261118"
-			hash="sha256:f788296f7049c14b11bae672ebc896b03efa58b4c621747046c05860802e8062"
+		<!-- Debian source snapshot from 2026-12-09. -->
+		<branch module="https://deb.debian.org/debian/pool/main/liby/libyuv/libyuv_0.0.1991.20261209.orig.tar.xz"
+			version="0.0.1991.20261209" checkoutdir="libyuv-0.0.1991.20261209"
+			hash="sha256:5e8ecc7318701d292da96084392fee951660cd3f5249f29d321e9f46a44de34b"
 			repo="xpra.org">
 			<patch file="https://raw.githubusercontent.com/Xpra-org/gtk-osx-build/master/patches/libyuv-add-pkgconfig.patch" strip="1" />
 		</branch>
