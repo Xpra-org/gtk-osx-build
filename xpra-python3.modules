@@ -775,9 +775,9 @@
 
 	<distutils id="python3-yaml" python3="1">
 		<branch
-			module="p/pyyaml/pyyaml-6.0.4.tar.gz"
-			hash="sha256:e24bf71af8a432d7808fabff134d38dfe16d3cbb41f2873bb4b1e42422de0a1a"
-			version="6.0.4"/>
+			module="p/pyyaml/pyyaml-6.0.5.tar.gz"
+			hash="sha256:0a4ff1cc504d5eb9d6b29df2b701379809d9a98a6d30c09a0ae135feb9b3b5f4"
+			version="6.0.5"/>
 		<dependencies>
 			<dep package="python3"/>
 		</dependencies>
